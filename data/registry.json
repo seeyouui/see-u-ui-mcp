@@ -1,9 +1,9 @@
 {
   "library": "see-u-ui",
   "version": "1.3.3",
-  "generatedAt": "2026-12-11T20:05:49.959Z",
-  "total": 121,
-  "withMeta": 121,
+  "generatedAt": "2026-12-11T20:18:20.080Z",
+  "total": 122,
+  "withMeta": 122,
   "components": [
     {
       "name": "SeeActionSheet",
@@ -100,7 +100,11 @@
         }
       ],
       "emits": [],
-      "slots": ["header", "default", "action"],
+      "slots": [
+        "header",
+        "default",
+        "action"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -326,7 +330,10 @@
         }
       ],
       "emits": [],
-      "slots": ["empty", "edit-icon"],
+      "slots": [
+        "empty",
+        "edit-icon"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -535,7 +542,11 @@
         }
       ],
       "emits": [],
-      "slots": ["icon", "default", "title"],
+      "slots": [
+        "icon",
+        "default",
+        "title"
+      ],
       "examples": [
         {
           "title": "四种类型",
@@ -742,7 +753,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -839,7 +852,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -905,7 +920,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -1025,7 +1042,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "数字徽标",
@@ -1225,7 +1244,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -1363,7 +1384,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -1378,7 +1401,9 @@
           "code": "<see-button title=\"镂空\" type=\"primary\" isHollow />\n<see-button title=\"禁用\" type=\"primary\" isDisabled />"
         }
       ],
-      "related": ["see-icon"]
+      "related": [
+        "see-icon"
+      ]
     },
     {
       "name": "SeeCalendar",
@@ -1572,7 +1597,11 @@
           "description": ""
         }
       ],
-      "slots": ["title", "subtitle", "footer"],
+      "slots": [
+        "title",
+        "subtitle",
+        "footer"
+      ],
       "examples": [
         {
           "title": "单选日期",
@@ -1650,7 +1679,11 @@
         }
       ],
       "emits": [],
-      "slots": ["header", "default", "footer"],
+      "slots": [
+        "header",
+        "default",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -1944,7 +1977,12 @@
         }
       ],
       "emits": [],
-      "slots": ["icon", "title", "value", "right"],
+      "slots": [
+        "icon",
+        "title",
+        "value",
+        "right"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2027,7 +2065,9 @@
           "description": "状态变化时触发"
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "单独使用",
@@ -2122,7 +2162,9 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2267,7 +2309,10 @@
           "description": ""
         }
       ],
-      "slots": ["text", "default"],
+      "slots": [
+        "text",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2518,7 +2563,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2541,7 +2588,10 @@
       "docUrl": "/components/config/",
       "props": [],
       "emits": [],
-      "slots": ["skeleton", "default"],
+      "slots": [
+        "skeleton",
+        "default"
+      ],
       "examples": [
         {
           "title": "根容器包裹",
@@ -2603,7 +2653,11 @@
         }
       ],
       "emits": [],
-      "slots": ["icon", "default", "extra"],
+      "slots": [
+        "icon",
+        "default",
+        "extra"
+      ],
       "examples": [
         {
           "title": "添加联系人",
@@ -2766,7 +2820,10 @@
         }
       ],
       "emits": [],
-      "slots": ["empty", "edit-icon"],
+      "slots": [
+        "empty",
+        "edit-icon"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2828,7 +2885,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -2981,7 +3040,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3110,7 +3171,11 @@
           "description": ""
         }
       ],
-      "slots": ["prefix", "default", "suffix"],
+      "slots": [
+        "prefix",
+        "default",
+        "suffix"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3217,7 +3282,13 @@
           "description": ""
         }
       ],
-      "slots": ["amount", "title", "description", "button", "stamp"],
+      "slots": [
+        "amount",
+        "title",
+        "description",
+        "button",
+        "stamp"
+      ],
       "examples": [
         {
           "title": "满减券",
@@ -3304,7 +3375,11 @@
         }
       ],
       "emits": [],
-      "slots": ["title", "value", "extra"],
+      "slots": [
+        "title",
+        "value",
+        "extra"
+      ],
       "examples": [
         {
           "title": "未选中",
@@ -3395,7 +3470,10 @@
         }
       ],
       "emits": [],
-      "slots": ["empty", "disabled-empty"],
+      "slots": [
+        "empty",
+        "disabled-empty"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3527,7 +3605,10 @@
         }
       ],
       "emits": [],
-      "slots": ["close", "default"],
+      "slots": [
+        "close",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3803,7 +3884,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3861,7 +3944,10 @@
         }
       ],
       "emits": [],
-      "slots": ["menu", "panels"],
+      "slots": [
+        "menu",
+        "panels"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -3943,7 +4029,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4005,7 +4093,10 @@
         }
       ],
       "emits": [],
-      "slots": ["image", "action"],
+      "slots": [
+        "image",
+        "action"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4162,7 +4253,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4292,7 +4385,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4387,7 +4482,10 @@
         }
       ],
       "emits": [],
-      "slots": ["header", "default"],
+      "slots": [
+        "header",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4481,7 +4579,9 @@
           "description": "全表单校验完成后触发"
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4555,7 +4655,11 @@
         }
       ],
       "emits": [],
-      "slots": ["label", "default", "error"],
+      "slots": [
+        "label",
+        "default",
+        "error"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4607,7 +4711,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4673,7 +4779,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4833,7 +4941,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -4992,7 +5102,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5135,7 +5247,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5144,6 +5258,153 @@
         {
           "title": "禁用缩放",
           "code": "<see-image-preview v-model:show=\"show\" :images=\"images\" :is-zoomable=\"false\" />"
+        }
+      ],
+      "related": []
+    },
+    {
+      "name": "SeeImgCropper",
+      "tag": "see-img-cropper",
+      "title": "图片裁剪",
+      "titleEn": "ImgCropper",
+      "category": "表单组件",
+      "description": "图片裁剪弹层：固定裁剪框内拖动/捏合缩放图片，支持旋转与导出，适合头像、封面等上传前二次裁切场景。",
+      "docUrl": "/components/img-cropper/",
+      "props": [
+        {
+          "name": "show",
+          "required": false,
+          "type": "boolean",
+          "description": "是否显示（v-model:show）",
+          "default": "false"
+        },
+        {
+          "name": "src",
+          "required": false,
+          "type": "string",
+          "description": "待裁剪图片地址（本地临时路径或网络 URL）",
+          "default": "''"
+        },
+        {
+          "name": "aspectRatio",
+          "required": false,
+          "type": "number",
+          "description": "裁剪框宽高比（宽/高），例如 1 为正方形、16/9 为宽屏",
+          "default": "1"
+        },
+        {
+          "name": "cropWidth",
+          "required": false,
+          "type": "string",
+          "description": "裁剪框宽度（CSS 长度，高度由 aspectRatio 推导）",
+          "default": "'560rpx'"
+        },
+        {
+          "name": "maxZoom",
+          "required": false,
+          "type": "number",
+          "description": "最大缩放倍数（相对铺满裁剪框的基准）",
+          "default": "3"
+        },
+        {
+          "name": "isShowRotate",
+          "required": false,
+          "type": "boolean",
+          "description": "是否显示旋转按钮",
+          "default": "true"
+        },
+        {
+          "name": "exportType",
+          "required": false,
+          "type": "'png' | 'jpg'",
+          "description": "导出图片类型",
+          "default": "'png'"
+        },
+        {
+          "name": "quality",
+          "required": false,
+          "type": "number",
+          "description": "JPG 质量 0-1",
+          "default": "0.92"
+        },
+        {
+          "name": "outputWidth",
+          "required": false,
+          "type": "number",
+          "description": "导出宽度（px）；不传则按原图像素裁剪尺寸",
+          "default": "0"
+        },
+        {
+          "name": "cancelText",
+          "required": false,
+          "type": "string",
+          "description": "取消按钮文案",
+          "default": "'取消'"
+        },
+        {
+          "name": "confirmText",
+          "required": false,
+          "type": "string",
+          "description": "确认按钮文案",
+          "default": "'完成'"
+        },
+        {
+          "name": "title",
+          "required": false,
+          "type": "string",
+          "description": "顶部标题",
+          "default": "'裁剪'"
+        },
+        {
+          "name": "overlayBackground",
+          "required": false,
+          "type": "string",
+          "description": "遮罩背景",
+          "default": "'rgba(0, 0, 0, 0.9)'"
+        },
+        {
+          "name": "zIndex",
+          "required": false,
+          "type": "number",
+          "description": "z-index",
+          "default": "2100"
+        },
+        {
+          "name": "duration",
+          "required": false,
+          "type": "number",
+          "description": "动画时长 ms",
+          "default": "280"
+        },
+        {
+          "name": "isLockScroll",
+          "required": false,
+          "type": "boolean",
+          "description": "是否锁定背景滚动",
+          "default": "true"
+        },
+        {
+          "name": "ariaLabel",
+          "required": false,
+          "type": "string",
+          "description": "无障碍标签",
+          "default": "'图片裁剪'"
+        }
+      ],
+      "emits": [],
+      "slots": [],
+      "examples": [
+        {
+          "title": "基本使用",
+          "code": "<see-img-cropper v-model:show=\"show\" :src=\"src\" @on-confirm=\"onConfirm\" />"
+        },
+        {
+          "title": "宽高比 16:9",
+          "code": "<see-img-cropper v-model:show=\"show\" :src=\"src\" :aspect-ratio=\"16/9\" />"
+        },
+        {
+          "title": "导出 JPG",
+          "code": "<see-img-cropper v-model:show=\"show\" :src=\"src\" export-type=\"jpg\" :quality=\"0.9\" :output-width=\"720\" />"
         }
       ],
       "related": []
@@ -5405,7 +5666,10 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["prefix", "suffix"],
+      "slots": [
+        "prefix",
+        "suffix"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5532,7 +5796,9 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["toolbar"],
+      "slots": [
+        "toolbar"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5591,7 +5857,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5775,7 +6043,10 @@
           "description": ""
         }
       ],
-      "slots": ["text", "default"],
+      "slots": [
+        "text",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -5988,7 +6259,16 @@
           "description": ""
         }
       ],
-      "slots": ["header", "loading", "error", "empty", "group", "item", "finished", "footer"],
+      "slots": [
+        "header",
+        "loading",
+        "error",
+        "empty",
+        "group",
+        "item",
+        "finished",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -6131,7 +6411,10 @@
         }
       ],
       "emits": [],
-      "slots": ["icon", "default"],
+      "slots": [
+        "icon",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -6266,7 +6549,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -6554,7 +6839,11 @@
         }
       ],
       "emits": [],
-      "slots": ["header", "default", "footer"],
+      "slots": [
+        "header",
+        "default",
+        "footer"
+      ],
       "examples": [
         {
           "title": "组件式调用",
@@ -6680,7 +6969,11 @@
         }
       ],
       "emits": [],
-      "slots": ["left", "center", "right"],
+      "slots": [
+        "left",
+        "center",
+        "right"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -6728,7 +7021,11 @@
         }
       ],
       "emits": [],
-      "slots": ["left", "center", "right"],
+      "slots": [
+        "left",
+        "center",
+        "right"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -6916,7 +7213,11 @@
         }
       ],
       "emits": [],
-      "slots": ["left-icon", "default", "right-icon"],
+      "slots": [
+        "left-icon",
+        "default",
+        "right-icon"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -7010,7 +7311,9 @@
         }
       ],
       "emits": [],
-      "slots": ["icon"],
+      "slots": [
+        "icon"
+      ],
       "examples": [
         {
           "title": "命令式调用",
@@ -7227,7 +7530,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -7838,7 +8143,12 @@
         }
       ],
       "emits": [],
-      "slots": ["default", "title", "content", "footer"],
+      "slots": [
+        "default",
+        "title",
+        "content",
+        "footer"
+      ],
       "examples": [
         {
           "title": "点击触发",
@@ -7995,7 +8305,11 @@
         }
       ],
       "emits": [],
-      "slots": ["header", "close-btn", "default"],
+      "slots": [
+        "header",
+        "close-btn",
+        "default"
+      ],
       "examples": [
         {
           "title": "底部弹出",
@@ -8096,7 +8410,16 @@
         }
       ],
       "emits": [],
-      "slots": ["thumb", "title", "desc", "tags", "price", "num", "footer", "bottom"],
+      "slots": [
+        "thumb",
+        "title",
+        "desc",
+        "tags",
+        "price",
+        "num",
+        "footer",
+        "bottom"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -8192,7 +8515,13 @@
         }
       ],
       "emits": [],
-      "slots": ["pulling", "loosing", "loading", "success", "default"],
+      "slots": [
+        "pulling",
+        "loosing",
+        "loading",
+        "success",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -8258,7 +8587,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "配合 radio-group 使用",
@@ -8337,7 +8668,9 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -8652,7 +8985,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -8731,7 +9066,10 @@
         }
       ],
       "emits": [],
-      "slots": ["item", "footer"],
+      "slots": [
+        "item",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -8874,7 +9212,10 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["left", "right"],
+      "slots": [
+        "left",
+        "right"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9037,7 +9378,11 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["prefix", "default", "empty"],
+      "slots": [
+        "prefix",
+        "default",
+        "empty"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9407,7 +9752,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9459,7 +9806,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9615,7 +9964,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9819,7 +10170,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -9884,7 +10237,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10011,7 +10366,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10133,7 +10490,11 @@
         }
       ],
       "emits": [],
-      "slots": ["tip", "default", "button"],
+      "slots": [
+        "tip",
+        "default",
+        "button"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10286,7 +10647,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "右侧操作按钮",
@@ -10379,7 +10742,9 @@
         }
       ],
       "emits": [],
-      "slots": ["item"],
+      "slots": [
+        "item"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10485,7 +10850,10 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["active", "inactive"],
+      "slots": [
+        "active",
+        "inactive"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10551,7 +10919,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -10894,7 +11264,15 @@
           "description": ""
         }
       ],
-      "slots": ["loading", "error", "empty", "`header-${column.key}`", "`cell-${column.key}`", "expand", "footer"],
+      "slots": [
+        "loading",
+        "error",
+        "empty",
+        "`header-${column.key}`",
+        "`cell-${column.key}`",
+        "expand",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -11008,7 +11386,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -11115,7 +11495,9 @@
           "description": ""
         }
       ],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -11605,7 +11987,10 @@
         }
       ],
       "emits": [],
-      "slots": ["icon", "default"],
+      "slots": [
+        "icon",
+        "default"
+      ],
       "examples": [
         {
           "title": "命令式调用",
@@ -11727,7 +12112,10 @@
         }
       ],
       "emits": [],
-      "slots": ["default", "content"],
+      "slots": [
+        "default",
+        "content"
+      ],
       "examples": [
         {
           "title": "长按触发",
@@ -11880,7 +12268,10 @@
         }
       ],
       "emits": [],
-      "slots": ["highlight", "content"],
+      "slots": [
+        "highlight",
+        "content"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -11954,7 +12345,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -12364,7 +12757,11 @@
           "description": "v-model 更新"
         }
       ],
-      "slots": ["preview", "preview-delete", "default"],
+      "slots": [
+        "preview",
+        "preview-delete",
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -12498,7 +12895,12 @@
           "description": ""
         }
       ],
-      "slots": ["empty", "header", "item", "footer"],
+      "slots": [
+        "empty",
+        "header",
+        "item",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -12549,7 +12951,10 @@
         }
       ],
       "emits": [],
-      "slots": ["item", "footer"],
+      "slots": [
+        "item",
+        "footer"
+      ],
       "examples": [
         {
           "title": "基本使用",
@@ -12645,7 +13050,9 @@
         }
       ],
       "emits": [],
-      "slots": ["default"],
+      "slots": [
+        "default"
+      ],
       "examples": [
         {
           "title": "基本使用",
