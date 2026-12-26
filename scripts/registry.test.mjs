@@ -10,6 +10,7 @@ test('shipped registry includes typed events, multiline props and default values
   const query = createQueries(reg)
   const api = tag => JSON.parse(query.get_component_api({ tag }))
   assert.equal(reg.total, reg.components.length)
+  assert.equal(api('see-backtop').name, 'SeeBackTop')
   assert.deepEqual(api('see-copy').events.map(e => e.bind), ['@on-success', '@on-error', '@on-click'])
   for (const tag of ['see-modal', 'see-action-sheet', 'see-popconfirm', 'see-popup']) {
     assert.ok(api(tag).events.some(e => e.bind === '@update:show'), tag)
