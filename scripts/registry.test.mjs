@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { createQueries, indexRegistry } from '../registry.mjs'
+
+const registry = (...components) => ({ library: 'see-u-ui', version: '1', components })
+
+test('serialize each known response once, only on demand, including case aliases', () => {
+  const reads = []
+  const tracked = key => ({ toJSON() { reads.push(key); return key } })
+  const component = {
+    tag: 'see-test', category: '基础', titleEn: tracked('summary'),
+    props: [tracked('prop')], examples: [tracked('example')],
+  }
+  const query = createQueries(registry(component))
+  assert.deepEqual(reads, [])
+  for (const tag of ['see-test', 'SEE-TEST']) {
+    query.list_components(tag === 'see-test' ? {} : { category: '' })
+    query.list_components({ category: '基础' })
+    query.get_component_api({ tag })
+    query.get_component_examples({ tag })
+  }
+  assert.deepEqual(reads, ['summary', 'summary', 'prop', 'example'])
+  createQueries(registry(component)).get_component_api({ tag: component.tag })
+  assert.equal(reads.length, 5, 'independent registries have independent caches')
+})
+
+test('preserve category and component order, empty categories and fallback text', () => {
+  const q = createQueries(registry(
+    { tag: 'see-a', category: 'B' }, { tag: 'see-b', category: 'A' },
+    { tag: 'see-c' }, { tag: 'see-d', category: 'B' },
+  ))
+  const all = JSON.parse(q.list_components({}))
+  assert.deepEqual(all.categories, ['B', 'A'])
+  assert.equal(all.total, 4)
+  const subset = JSON.parse(q.list_components({ category: 'B' }))
+  assert.deepEqual(subset.components.map(c => c.tag), ['see-a', 'see-d'])
+  assert.deepEqual(subset.categories, all.categories)
+  assert.equal(q.list_components({ category: 'constructor' }), '分组 `constructor` 无组件。可用分组：B、A')
+})
+
+test('rank suggestions by prefix, length and input order; never substitute a wrong tag', () => {
+  const tags = ['ba', 'ac', 'aa', 'cab', 'az', 'able', 'ab']
+  const q = createQueries(registry(...tags.map(t => ({ tag: 'see-' + t }))))
+  assert.equal(q.get_component_api({ tag: 'see-a' }), '未找到组件 `see-a`。你是否想找：see-ac, see-aa, see-az, see-ab, see-able')
+  assert.equal(q.get_component_examples({ tag: 'b' }), '未找到组件 `b`。你是否想找：see-ba, see-ab, see-cab, see-able')
+  assert.equal(q.get_component_api({ tag: 'see-' }), '未找到组件 `see-`。可用 list_components 查看全部标签。')
+})
+
+test('format event names, preserve empty payloads, handle missing examples and absolute links', () => {
+  const q = createQueries(registry({
+    tag: 'see-demo', docUrl: 'https://example.com/demo',
+    emits: [{ name: 'onURLChange', payload: '' }, { name: 'update:modelValue' }],
+  }))
+  const api = JSON.parse(q.get_component_api({ tag: 'SEE-DEMO' }))
+  assert.deepEqual(api.events, [
+    { bind: '@on-url-change', emit: 'onURLChange', payload: '' },
+    { bind: '@update:model-value', emit: 'update:modelValue' },
+  ])
+  assert.equal(q.get_component_examples({ tag: 'see-demo' }), '组件 `see-demo` 暂无示例，可参考文档：https://example.com/demo')
+})
+
+test('sync and runtime reject incomplete registries and report each duplicate once', () => {
+  assert.throws(() => indexRegistry(null), /期望对象/)
+  assert.throws(() => indexRegistry(registry()), /缺少 components 数组/)
+  assert.throws(() => indexRegistry({ components: [{}] }), /缺少 version 字段/)
+  const components = ['a', 'b', 'b', 'a', 'b'].map(tag => ({ tag }))
+  assert.throws(() => indexRegistry(registry(...components)), /重复 tag：b, a$/)
+})

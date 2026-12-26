@@ -9,6 +9,7 @@
   "main": "./index.mjs",
   "files": [
     "index.mjs",
+    "registry.mjs",
     "data/registry.json",
     "README.md"
   ],
@@ -24,11 +25,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/seeyouui/see-u-ui.git"
+    "url": "git+https://github.com/seeyouui/see-u-ui-mcp.git"
   },
   "license": "MIT",
   "scripts": {
     "sync": "node scripts/sync-registry.mjs",
+    "test": "node --test scripts/registry.test.mjs && node scripts/probe.mjs",
+    "bench": "node scripts/bench.mjs",
     "start": "node index.mjs"
   },
   "dependencies": {

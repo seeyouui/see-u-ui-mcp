@@ -3,6 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import url from 'node:url'
+import { indexRegistry } from '../registry.mjs'
 
 const __dirname = path.dirname(url.fileURLToPath(import.meta.url))
 const SRC = path.resolve(__dirname, '../../see-u-ui/scripts/gen-ai-meta/registry.json')
@@ -23,26 +24,16 @@ try {
   process.exit(1)
 }
 
-if (!Array.isArray(reg.components) || reg.components.length === 0) {
-  console.error('[sync] registry.json 数据结构异常：缺少 components 数组')
-  process.exit(1)
-}
-
-if (!reg.version) {
-  console.error('[sync] registry.json 缺少 version 字段')
+try {
+  indexRegistry(reg)
+} catch (err) {
+  console.error('[sync] registry.json ' + err.message)
   process.exit(1)
 }
 
 if (reg.total !== reg.components.length) {
   console.warn('[sync] 警告：reg.total (' + reg.total + ') 与 components.length (' + reg.components.length + ') 不一致，已按实际数量修正')
   reg.total = reg.components.length
-}
-
-const tags = reg.components.map(c => c.tag)
-const dupes = tags.filter((t, i) => tags.indexOf(t) !== i)
-if (dupes.length) {
-  console.error('[sync] 存在重复 tag：' + [...new Set(dupes)].join(', '))
-  process.exit(1)
 }
 
 fs.mkdirSync(DATA_DIR, { recursive: true })
