@@ -5,7 +5,7 @@ import path from 'node:path'
 import url from 'node:url'
 
 const __dirname = path.dirname(url.fileURLToPath(import.meta.url))
-const ENTRY = path.resolve(__dirname, '../index.mjs')
+const ENTRY = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(__dirname, '../index.mjs')
 
 const TIMEOUT = setTimeout(async () => {
   console.error('PROBE_TIMEOUT')
@@ -15,7 +15,7 @@ const TIMEOUT = setTimeout(async () => {
 const client = new Client({ name: 'probe', version: '1.0.0' })
 
 try {
-  const transport = new StdioClientTransport({ command: 'node', args: [ENTRY] })
+  const transport = new StdioClientTransport({ command: process.execPath, args: [ENTRY] })
   await client.connect(transport)
 
   const tools = await client.listTools()

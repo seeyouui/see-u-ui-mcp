@@ -1,8 +1,10 @@
 # see-u-ui-mcp
 
-[see-u-ui](https://www.npmjs.com/package/see-u-ui) 组件库的 MCP (Model Context Protocol) 服务。让 AI 助手（Cursor / Claude Code 等）实时查询全部组件的 props / events / slots / 示例，**按需查询、不占上下文**。
+[see-u-ui](https://www.npmjs.com/package/see-u-ui) 组件库的 MCP (Model Context Protocol) 服务。让 AI 助手（Cursor / Claude Code 等）按需查询当前注册表中的组件属性、事件、插槽和示例。
 
 数据来自库的单一数据源 `registry.json`，构建期同步进本包 `data/`，运行时读本地副本，无跨包依赖，可独立发布。
+
+服务启动时按标签和分组建立索引，首次查询后复用格式化结果。缓存只包含已有组件和分组，未命中的输入不会占用缓存。同步数据后请重启服务以加载新快照。
 
 ## 工具
 
@@ -75,9 +77,15 @@ claude mcp add see-u-ui -- node /path/to/see-u-ui-mcp/index.mjs
 ## 验证
 
 ```bash
-node scripts/probe.mjs
-# 期望输出 PROBE_OK，并列出 3 个工具与抽检结果
+npm test                          # 单元测试和官方 SDK 的 stdio 探针，成功时输出 PROBE_OK
+node scripts/probe.mjs /path/to/package/index.mjs  # 验证解包后的服务
+npm run bench                     # 当前版本
+node scripts/bench.mjs ./old/index.mjs            # 共用 node_modules 的旧版入口
 ```
+
+对比时使用相同的 Node.js 版本、依赖和注册表。若旧仓库单独安装了依赖，请将 `bench.mjs` 复制到旧仓库的 `scripts/` 下，执行 `node scripts/bench.mjs`。
+
+基准预热后取 9 批的中位数，单位为微秒。每批 `handler` 执行 2,000 次工具回调，每批 `stdio` 通过官方 SDK 串行请求 50 次，包含 JSON-RPC 编解码与进程间传输。两项均不计服务启动时间。
 
 ## 维护
 
