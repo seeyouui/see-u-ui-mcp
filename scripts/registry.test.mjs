@@ -1,8 +1,26 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { readFileSync } from 'node:fs'
 import { createQueries, indexRegistry } from '../registry.mjs'
 
 const registry = (...components) => ({ library: 'see-u-ui', version: '1', components })
+
+test('shipped registry includes typed events, multiline props and default values', () => {
+  const reg = JSON.parse(readFileSync(new URL('../data/registry.json', import.meta.url), 'utf8'))
+  const query = createQueries(reg)
+  const api = tag => JSON.parse(query.get_component_api({ tag }))
+  assert.equal(reg.total, reg.components.length)
+  assert.deepEqual(api('see-copy').events.map(e => e.bind), ['@on-success', '@on-error', '@on-click'])
+  for (const tag of ['see-modal', 'see-action-sheet', 'see-popconfirm', 'see-popup']) {
+    assert.ok(api(tag).events.some(e => e.bind === '@update:show'), tag)
+  }
+  const mode = api('see-image').props.find(p => p.name === 'mode')
+  assert.equal(mode?.default, "'scaleToFill'")
+  assert.match(mode.type, /'aspectFill'/)
+  const text = api('see-text').props
+  assert.ok(!text.some(p => p.name === 'duration'))
+  assert.match(text.find(p => p.name === 'countUp').type, /duration\?: number/)
+})
 
 test('serialize each known response once, only on demand, including case aliases', () => {
   const reads = []

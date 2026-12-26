@@ -16,6 +16,10 @@
 
 > 事件绑定名统一 kebab-case：内部 emit `onClick` 对应模板 `@on-click`。`get_component_api` 返回的 `events[].bind` 即模板可直接使用的绑定名。
 
+当前 Git 快照收录 213 个组件。主库生成器按 Vue 声明提取顶层属性和事件，读取静态默认值，并保留对象内部的配置项。例如，查询 `see-text` 时，`duration` 属于 `countUp`。查询 `see-copy` 会返回 `@on-success`、`@on-error`、`@on-click`。
+
+已发布的 `see-u-ui-mcp@1.3.3` 与 Git 源码中的版本号相同，数据快照不同。需要当前组件数据时使用下方本地入口，调用 `list_components` 并核对 `total`。
+
 ## 安装
 
 ```bash
