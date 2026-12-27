@@ -36,9 +36,11 @@ test('ship usable large-data examples and keep every shared documentation link',
   assert.match(snippets('see-table'), /:selected-keys=/)
   assert.match(snippets('see-index-list'), /is-virtual/)
   assert.match(snippets('see-select'), /:max-tag-count=/)
+  assert.match(snippets('see-select'), /:options="groups" is-multiple/)
   assert.match(snippets('see-calendar'), /mode="multiple"/)
   assert.match(snippets('see-checkbox-group'), /checkAll\(\)/)
   assert.match(snippets('see-form'), /validateField\(/)
+  assert.match(snippets('see-form'), /:key="name" :field="name"/)
   assert.match(snippets('see-form-item'), /field="/)
 })
 
