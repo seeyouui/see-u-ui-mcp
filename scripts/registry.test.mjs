@@ -42,6 +42,7 @@ test('ship usable large-data examples and keep every shared documentation link',
   assert.match(snippets('see-filter'), /v-model="values"[^>]*@on-reset=[^>]*@on-confirm=/)
   assert.match(snippets('see-cascader'), /v-model="path"[^>]*:is-close-on-select-leaf="false"/)
   assert.match(snippets('see-calendar'), /mode="multiple"/)
+  assert.match(snippets('see-marquee'), /direction="down"[^>]*is-force-scroll[^>]*:is-paused=/)
   assert.match(snippets('see-checkbox-group'), /checkAll\(\)/)
   assert.match(snippets('see-form'), /validateField\(/)
   assert.match(snippets('see-form'), /:key="name" :field="name"/)
