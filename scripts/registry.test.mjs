@@ -23,6 +23,25 @@ test('shipped registry includes typed events, multiline props and default values
   assert.match(text.find(p => p.name === 'countUp').type, /duration\?: number/)
 })
 
+test('ship usable large-data examples and keep every shared documentation link', () => {
+  const reg = JSON.parse(readFileSync(new URL('../data/registry.json', import.meta.url), 'utf8'))
+  const query = createQueries(reg)
+  const snippets = tag => JSON.parse(query.get_component_examples({ tag })).examples.map(e => e.code).join('\n')
+  for (const { tag, docUrl, examples } of reg.components) {
+    const api = JSON.parse(query.get_component_api({ tag }))
+    assert.equal(api.docUrl, 'https://www.seeuui.cn' + docUrl, tag)
+    assert.deepEqual(JSON.parse(query.get_component_examples({ tag })).examples, examples, tag)
+  }
+  assert.match(snippets('see-tree'), /<see-tree[^>]*v-model[^>]*is-virtual/)
+  assert.match(snippets('see-table'), /:selected-keys=/)
+  assert.match(snippets('see-index-list'), /is-virtual/)
+  assert.match(snippets('see-select'), /:max-tag-count=/)
+  assert.match(snippets('see-calendar'), /mode="multiple"/)
+  assert.match(snippets('see-checkbox-group'), /checkAll\(\)/)
+  assert.match(snippets('see-form'), /validateField\(/)
+  assert.match(snippets('see-form-item'), /field="/)
+})
+
 test('serialize each known response once, only on demand, including case aliases', () => {
   const reads = []
   const tracked = key => ({ toJSON() { reads.push(key); return key } })
