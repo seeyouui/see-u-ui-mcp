@@ -18,6 +18,8 @@
 
 当前 Git 快照收录 213 个组件。主库生成器按 Vue 声明提取顶层属性和事件，读取静态默认值，并保留对象内部的配置项。例如，查询 `see-text` 时，`duration` 属于 `countUp`。查询 `see-copy` 会返回 `@on-success`、`@on-error`、`@on-click`。
 
+处理大数据时，可以用 `get_component_examples` 查询 `see-tree`、`see-index-list` 的虚拟滚动和 `see-table` 的受控行选择。`see-form` 的示例还展示了如何按字段校验。`see-form-item`、`see-checkbox-group` 会指向各自父组件的文档。
+
 已发布的 `see-u-ui-mcp@1.3.3` 与 Git 源码中的版本号相同，数据快照不同。需要当前组件数据时使用下方本地入口，调用 `list_components` 并核对 `total`。
 
 ## 安装
