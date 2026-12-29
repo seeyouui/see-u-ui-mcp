@@ -1,0 +1,2 @@
+# Keep the executable's shebang valid on Unix when packing on Windows.
+/index.mjs text eol=lf
