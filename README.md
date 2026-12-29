@@ -24,6 +24,8 @@
 
 ## 安装
 
+请使用 Node.js 22.12.0 或更高版本。当前 MCP SDK 依赖的 `@hono/node-server` 2.x 需要这个版本。
+
 ```bash
 # 已发布后（推荐）
 npx see-u-ui-mcp
